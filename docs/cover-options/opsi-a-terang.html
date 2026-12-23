@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsi A · Editorial Terang</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:#1C1718}
+.cv{position:fixed;inset:0;overflow:auto;background:
+ radial-gradient(ellipse 70% 60% at 15% 20%,rgba(91,22,36,.10),transparent 62%),
+ radial-gradient(ellipse 60% 55% at 88% 82%,rgba(197,155,67,.24),transparent 62%),
+ linear-gradient(155deg,#F7F5F2,#EFEBE4 55%,#F7F5F2);transition:opacity .5s,transform .5s,filter .5s}
+.cv.out{opacity:0;transform:scale(1.03);filter:blur(8px);pointer-events:none}
+.rings{position:absolute;left:24%;top:50%;width:min(900px,110vw);transform:translate(-50%,-50%);opacity:.9;pointer-events:none}
+.spin{transform-origin:400px 400px;animation:s 110s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+.wrap{position:relative;min-height:100%;max-width:1240px;margin:auto;padding:40px 36px;display:grid;grid-template-columns:1.15fr minmax(320px,430px);gap:72px;align-items:center}
+.kick{font:700 .7rem 'Plus Jakarta Sans';letter-spacing:.15em;text-transform:uppercase;color:#8A6518;display:flex;gap:10px;align-items:center;margin-bottom:18px}
+.kick:before{content:"";width:28px;height:1.5px;background:linear-gradient(90deg,#C59B43,transparent)}
+h1{font:600 clamp(2.4rem,4.6vw,3.8rem)/1.06 Fraunces,serif;letter-spacing:-.025em;margin-bottom:18px}
+h1 em{color:#9A6E1C;font-weight:500}
+p.d{color:#4A3F42;line-height:1.7;max-width:480px;margin-bottom:26px}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{padding:8px 14px;border-radius:999px;background:rgba(255,253,249,.85);border:1px solid #CFC6B9;font-size:.76rem;color:#4A3F42}
+.chip b{font-family:'JetBrains Mono';color:#5B1624}
+.card{position:relative;background:rgba(255,253,249,.88);border:1px solid #CFC6B9;border-radius:22px;padding:34px 30px 28px;text-align:center;backdrop-filter:blur(20px);box-shadow:0 24px 56px -20px rgba(60,13,23,.18);overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#5B1624 58%,#C59B43)}
+.card img{width:230px;max-width:80%}
+.card h2{font:600 1.4rem Fraunces,serif;margin:14px 0 6px}
+.card small{display:block;font:500 .7rem 'JetBrains Mono';letter-spacing:.1em;text-transform:uppercase;color:#8A6518;margin-bottom:22px}
+button{width:100%;padding:14px;border-radius:12px;border:1px solid rgba(197,155,67,.65);background:linear-gradient(135deg,#5B1624,#721C2E);color:#FBF6EC;font:600 .9rem 'Plus Jakarta Sans';cursor:pointer;box-shadow:0 10px 24px -10px rgba(91,22,36,.55)}
+button:hover{transform:translateY(-1px)}
+.ft{margin-top:14px;font:500 .68rem 'JetBrains Mono';color:#74686B}
+@media(max-width:900px){.wrap{grid-template-columns:1fr;gap:28px}}
+</style></head><body>
+<section class="cv" id="cv">
+<svg class="rings" viewBox="0 0 800 800" fill="none"><g class="spin"><circle cx="400" cy="400" r="365" stroke="rgba(91,22,36,.14)" stroke-dasharray="3 11"/><circle cx="400" cy="400" r="315" stroke="rgba(184,141,50,.4)" stroke-dasharray="140 280 80 280"/></g><circle cx="400" cy="400" r="258" stroke="rgba(91,22,36,.12)"/><circle cx="400" cy="400" r="185" stroke="rgba(184,141,50,.3)"/><circle cx="400" cy="400" r="110" stroke="rgba(91,22,36,.12)" stroke-dasharray="4 6"/></svg>
+<div class="wrap">
+ <div><div class="kick">Platform Analisis Psikometri</div>
+ <h1>Dari data skala ke <em>bukti pengukuran</em> yang terukur.</h1>
+ <p class="d">CFA dengan korelasi polikorik, model Rasch/IRT, dan meta-analisis multilevel dalam satu ruang kerja yang berjalan di peramban.</p>
+ <div class="chips"><span class="chip">Modul: <b>CFA</b></span><span class="chip">Modul: <b>Rasch / IRT</b></span><span class="chip">Modul: <b>Meta-Analisis</b></span><span class="chip">Mesin: <b>R · WebAssembly</b></span></div></div>
+ <div class="card"><img src="../kawe-icon.png" alt="Kawe"><h2>Kawe</h2><small>Quantitative &amp; Psychometrics</small>
+ <button onclick="document.getElementById('cv').classList.add('out')">Masuk ke Ruang Kerja →</button><div class="ft">v0.11</div></div>
+</div></section></body></html>

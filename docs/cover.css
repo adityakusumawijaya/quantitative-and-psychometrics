@@ -75,5 +75,5 @@
   display: grid; place-items: center;
   box-shadow: 0 20px 44px -16px rgba(0,0,0,.6), 0 0 0 8px rgba(229,190,103,.10);
 }
-.kp-cover-emblem img { width: 96px; height: auto; display: block; }
-@media (max-width: 480px) { .kp-cover-emblem { width: 108px; height: 108px; } .kp-cover-emblem img { width: 78px; } }
+.kp-cover-emblem img { width: 106px; height: auto; display: block; }
+@media (max-width: 480px) { .kp-cover-emblem { width: 108px; height: 108px; } .kp-cover-emblem img { width: 86px; } }

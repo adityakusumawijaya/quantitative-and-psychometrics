@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opsi B1 · Wright Map</title><link rel="stylesheet" href="b-base.css">
+<style>
+.cv{background:radial-gradient(ellipse 60% 50% at 50% 40%,rgba(114,24,44,.5),transparent 65%),#110F10}
+.logo{width:130px;height:130px;margin-bottom:26px}
+h1{font:600 clamp(3.4rem,10vw,6.2rem)/1 Fraunces,serif;letter-spacing:.14em;padding-left:.14em}
+.rule{width:120px;height:1px;background:linear-gradient(90deg,transparent,#D4AE5E,transparent);margin:24px auto}
+.lead{max-width:460px;margin:auto}.btn{margin-top:32px}.ver{margin-top:20px}
+.wm{position:absolute;top:0;bottom:0;width:min(26vw,300px);opacity:.9}
+.wm.l{left:3vw}.wm.r{right:3vw}
+.bar{animation:b 5s ease-in-out infinite alternate}@keyframes b{from{opacity:.3}to{opacity:1}}
+@media(max-width:760px){.wm{opacity:.35;width:34vw}}
+</style></head><body>
+<section class="cv" id="cv">
+<svg class="wm l layer" viewBox="0 0 300 900" preserveAspectRatio="none" fill="none"><line x1="150" y1="60" x2="150" y2="840" stroke="rgba(212,174,94,.35)"/><g stroke="#D4AE5E" stroke-width="3" stroke-linecap="round" id="pl"></g><text x="150" y="40" fill="#9B8F91" font-family="JetBrains Mono" font-size="11" text-anchor="middle" letter-spacing="3">PERSON</text></svg>
+<svg class="wm r layer" viewBox="0 0 300 900" preserveAspectRatio="none" fill="none"><line x1="150" y1="60" x2="150" y2="840" stroke="rgba(212,174,94,.35)"/><g stroke="#B85265" stroke-width="3" stroke-linecap="round" id="it"></g><text x="150" y="40" fill="#9B8F91" font-family="JetBrains Mono" font-size="11" text-anchor="middle" letter-spacing="3">ITEM</text></svg>
+<div class="center"><div class="logo"><img src="../kawe-icon.png" alt="Kawe"></div>
+<h1 class="gold">KAWE</h1><div class="sub">Quantitative &amp; Psychometrics</div><div class="rule"></div>
+<p class="lead">CFA, Rasch/IRT, dan meta-analisis multilevel. Analisis psikometri modern, langsung di peramban.</p>
+<button class="btn" onclick="document.getElementById('cv').classList.add('out')">MASUK</button><div class="ver">v0.11</div></div></section>
+<script>
+function mk(id,side){var g=document.getElementById(id),h='';for(var i=0;i<26;i++){var y=90+i*29,z=(i-13)/4.2,w=Math.exp(-z*z/2)*110+10+((i*37)%13);var x=side?150:150-w,x2=side?150+w:150;h+='<line class="bar" style="animation-delay:'+((i%9)*.4)+'s" x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y+'"/>'}g.innerHTML=h}
+mk('pl',0);mk('it',1);
+</script></body></html>

@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --kp-maroon: #5B1624;
   --kp-maroon-mid: #731E30;
   --kp-maroon-deep: #2A0810;
@@ -69,11 +69,5 @@
   .kp-ring-spin, .kp-ring-rev, .kp-cover-main { animation: none; }
   .kp-cover { transition: none; }
 }
-.kp-cover-emblem {
-  width: 132px; height: 132px; margin-bottom: 22px; border-radius: 50%;
-  background: var(--kp-cream); border: 2px solid var(--kp-gold-bright);
-  display: grid; place-items: center;
-  box-shadow: 0 20px 44px -16px rgba(0,0,0,.6), 0 0 0 8px rgba(229,190,103,.10);
-}
-.kp-cover-emblem img { width: 106px; height: auto; display: block; }
-@media (max-width: 480px) { .kp-cover-emblem { width: 108px; height: 108px; } .kp-cover-emblem img { width: 86px; } }
+.kp-cover-logo { width: 44px; height: 44px; background: var(--kp-cream); padding: 4px; }
+.kp-cover-logo img { width: 100%; height: auto; display: block; }

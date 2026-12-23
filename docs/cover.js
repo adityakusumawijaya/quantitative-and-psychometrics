@@ -13,5 +13,5 @@ function openCover() {
 }
 document.addEventListener('DOMContentLoaded', function () {
   var btn = document.getElementById('kp-cover-cta');
-  if (btn) { btn.addEventListener('click', enterCover); btn.focus({ preventScroll: true }); }
+  if (btn) { btn.addEventListener('click', enterCover); }
 });
